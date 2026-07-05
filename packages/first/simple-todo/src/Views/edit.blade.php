@@ -1,11 +1,11 @@
 @extends('simple-todo::layouts.app')
 
-@section('title', 'ویرایش Todo')
+@section('title', 'ویرایش کار')
 
 @section('content')
     <div class="card">
         <div class="card-header">
-            <h3>✏️ ویرایش Todo: {{ $todo->title }}</h3>
+            <h3> ویرایش Todo: {{ $todo->title }}</h3>
         </div>
         <div class="card-body">
             <form action="{{ route('todo.update', $todo->id) }}" method="POST">
@@ -46,7 +46,7 @@
                 </div>
 
                 <div class="d-flex gap-2">
-                    <button type="submit" class="btn btn-primary">🔄 بروزرسانی</button>
+                    <button type="submit" class="btn btn-primary"> بروزرسانی</button>
                     <a href="{{ route('todo.index') }}" class="btn btn-secondary">بازگشت</a>
                 </div>
             </form>

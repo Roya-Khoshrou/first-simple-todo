@@ -10,7 +10,7 @@ class TodoController extends Controller
 {
     public function index()
     {
-        $todos = Todo::latest()->paginate(10);
+        $todos = Todo::paginate(10);
         return view('simple-todo::index', compact('todos'));
     }
 

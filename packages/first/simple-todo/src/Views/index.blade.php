@@ -4,8 +4,8 @@
 
 @section('content')
     <div class="d-flex justify-content-between align-items-center mb-4">
-        <h1>📋 لیست کارها</h1>
-        <a href="{{ route('todo.create') }}" class="btn btn-primary">➕ ایجاد Todo جدید</a>
+        <h1> لیست کارها</h1>
+        <a href="{{ route('todo.create') }}" class="btn btn-primary">➕ ایجاد کار جدید</a>
     </div>
 
     <div class="table-responsive">
@@ -34,19 +34,19 @@
                         <td>{{ $todo->created_at ? $todo->created_at->format('Y/m/d H:i') : '—' }}</td>
                         <td>
                             <div class="btn-group btn-group-sm">
-                                <a href="{{ route('todo.show', $todo->id) }}" class="btn btn-info">🔍</a>
-                                <a href="{{ route('todo.edit', $todo->id) }}" class="btn btn-warning">✏️</a>
+                                <a href="{{ route('todo.show', $todo->id) }}" class="btn btn-info">نمایش</a>
+                                <a href="{{ route('todo.edit', $todo->id) }}" class="btn btn-warning">ویرایش</a>
                                 <form action="{{ route('todo.destroy', $todo->id) }}" method="POST" class="d-inline">
                                     @csrf
                                     @method('DELETE')
-                                    <button type="submit" class="btn btn-danger" onclick="return confirm('آیا مطمئن هستید؟')">🗑️</button>
+                                    <button type="submit" class="btn btn-danger" onclick="return confirm('آیا مطمئن هستید؟')">حذف</button>
                                 </form>
                             </div>
                         </td>
                     </tr>
                 @empty
                     <tr>
-                        <td colspan="6" class="text-center">هیچ Todo ای وجود ندارد!</td>
+                        <td colspan="6" class="text-center">هیچ کاری وجود ندارد!</td>
                     </tr>
                 @endforelse
             </tbody>

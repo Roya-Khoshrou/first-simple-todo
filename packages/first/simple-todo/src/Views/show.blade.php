@@ -1,11 +1,11 @@
 @extends('simple-todo::layouts.app')
 
-@section('title', 'جزییات Todo')
+@section('title', 'جزییات کار')
 
 @section('content')
     <div class="card">
         <div class="card-header d-flex justify-content-between align-items-center">
-            <h3>🔍 جزییات Todo</h3>
+            <h3> جزییات کار</h3>
             <span class="{{ $todo->getStatusBadgeClass() }} fs-6">
                 {{ $todo->getStatusName() }}
             </span>
@@ -22,7 +22,7 @@
             <p><small class="text-muted">آخرین بروزرسانی: {{ $todo->updated_at ? $todo->updated_at->format('Y/m/d H:i') : '—' }}</small></p>
 
             <div class="d-flex gap-2 mt-3">
-                <a href="{{ route('todo.edit', $todo->id) }}" class="btn btn-warning">✏️ ویرایش</a>
+                <a href="{{ route('todo.edit', $todo->id) }}" class="btn btn-warning"> ویرایش</a>
                 <a href="{{ route('todo.index') }}" class="btn btn-secondary">بازگشت به لیست</a>
             </div>
         </div>

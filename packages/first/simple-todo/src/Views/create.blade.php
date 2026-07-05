@@ -1,11 +1,11 @@
 @extends('simple-todo::layouts.app')
 
-@section('title', 'ایجاد Todo جدید')
+@section('title', 'ایجاد کار جدید')
 
 @section('content')
     <div class="card">
         <div class="card-header">
-            <h3>➕ ایجاد Todo جدید</h3>
+            <h3> ایجاد کار جدید</h3>
         </div>
         <div class="card-body">
             @if ($errors->any())
@@ -55,7 +55,7 @@
                 </div>
 
                 <div class="d-flex gap-2">
-                    <button type="submit" class="btn btn-success">💾 ذخیره</button>
+                    <button type="submit" class="btn btn-success"> ذخیره</button>
                     <a href="{{ route('todo.index') }}" class="btn btn-secondary">بازگشت</a>
                 </div>
             </form>
