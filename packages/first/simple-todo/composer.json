@@ -1,0 +1,13 @@
+{
+    "name": "first/simple-todo",
+    "description": "A simple todo package with CRUD operations",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "First\\SimpleTodo\\": "src/"
+        }
+    },
+    "require": {},
+    "minimum-stability": "dev"
+}
